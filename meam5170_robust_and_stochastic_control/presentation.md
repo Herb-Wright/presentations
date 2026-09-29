@@ -253,7 +253,7 @@ Consider a bounded uncertainty set $\mathcal W$ and linearized dynamics around a
 We want to optimize a *tube* around it so that we are guaranteed to remain in the tube[^3]. We pick an template set $\mathcal E$ and can formulate:
 \begin{align*}
     \min_{\bar x_{0:T}, \bar u_{0:T-1}, \alpha_{0:T}} &\; c_T(\bar x_T) + \sum_{t=0}^{T-1} c(\bar x_t, \bar u_t) + \sum_{t=1}^T \gamma \alpha_t \\
-    \text{s.t.} &\; \bar x_{t+1} = A_t \bar x_t + B_t \bar u_t + d_t \bar u_t \qquad \bar x_0 = x_\text{init} \\
+    \text{s.t.} &\; \bar x_{t+1} = A_t \bar x_t + B_t \bar u_t  \qquad \bar x_0 = x_\text{init} \\
     &\; \alpha_{t+1} \mathcal E \supseteq (A_t + B_t K_t) (\alpha_t \mathcal E) \oplus \mathcal W \quad \alpha_t \geq 0 \\
     &\; \bar x_t + \alpha_t \mathcal E \subseteq \mathcal X, \quad \bar u_t + K_t (\alpha_t \mathcal E) \subseteq \mathcal U 
 \end{align*}
